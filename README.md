@@ -59,7 +59,7 @@ Confidence Score: 99.87%
 
 - keras_model.h5
 - labels.txt
-- test.py
+- cat_dog_classifier.py
 - caaat.jpg
 
 ---
